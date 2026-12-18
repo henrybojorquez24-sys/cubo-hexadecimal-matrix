@@ -1,0 +1,8 @@
+{
+  "name": "Cubo Hexadecimal Matrix",
+  "description": "Exploración dimensional de lógica binaria y hexadecimal en una matriz cúbica interactiva.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

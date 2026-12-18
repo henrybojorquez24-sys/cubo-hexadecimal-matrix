@@ -1,0 +1,21 @@
+{
+  "collections": {
+    "secure_nodes": {
+      "id": "string",
+      "owner_id": "string",
+      "data_hex": "string",
+      "type": "string",
+      "metadata": {
+        "bit_depth": "number",
+        "timestamp": "timestamp"
+      },
+      "created_at": "timestamp"
+    },
+    "user_vault": {
+      "id": "string",
+      "uid": "string",
+      "encrypted_payload": "string",
+      "last_sync": "timestamp"
+    }
+  }
+}
